@@ -1,0 +1,168 @@
+/* Outer Wrapper */
+.ssd-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to right, #ffe0ef, #e8d4ff);
+  padding: 40px;
+}
+
+/* Main Card */
+.ssd-card {
+  width: 100%;
+  max-width: 650px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 30px;
+  border-radius: 24px;
+  position: relative;
+  text-align: center;
+  border: 1px solid #f6a5c0;
+  box-shadow: 0px 12px 30px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+/* Ribbon */
+.ssd-ribbon {
+  position: absolute;
+  top: 6px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #e91e63;
+  color: white;
+  padding: 6px 18px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  box-shadow: 0 0 8px rgba(233, 30, 99, 0.8);
+  z-index: 5;
+}
+
+/* Image */
+.ssd-image-wrapper {
+  display: flex;
+  justify-content: center;
+  z-index: 10;
+}
+
+.ssd-image {
+  width: 230px;
+  height: 210px;
+  border-radius: 12px;
+  border: 4px solid #d81b60;
+  object-fit: cover;
+  box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ssd-image:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 14px 25px rgba(0, 0, 0, 0.35);
+}
+
+/* Couple Names */
+.ssd-names {
+  margin-top: 15px;
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+}
+
+.ssd-bio-ids {
+  margin-top: 5px;
+  font-size: 16px;
+  color: #444;
+}
+
+/* Marriage Date */
+.ssd-date {
+  margin-top: 25px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.ssd-date span {
+  color: #d81b60;
+}
+
+/* Rating */
+.ssd-rating {
+  margin: 20px 0;
+}
+
+/* Story */
+.ssd-story {
+  font-size: 18px;
+  font-style: italic;
+  color: #444;
+  line-height: 1.7;
+  border-left: 4px solid #e91e63;
+  padding-left: 12px;
+  transition: transform 0.3s ease;
+}
+
+.ssd-story:hover {
+  transform: translateX(6px);
+}
+
+/* Extra Story Section */
+.ssd-extra {
+  margin-top: 25px;
+  background: #ffe4ef;
+  border-left: 4px solid #e91e63;
+  padding: 15px;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(255, 105, 180, 0.2);
+}
+
+.ssd-extra-title {
+  color: #d81b60;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.ssd-extra-text {
+  color: #444;
+}
+
+/* _________________________
+    RESPONSIVE DESIGN
+___________________________*/
+
+@media (max-width: 768px) {
+  .ssd-card {
+    padding: 22px;
+  }
+
+  .ssd-image {
+    width: 190px;
+    height: 180px;
+  }
+
+  .ssd-names {
+    font-size: 20px;
+  }
+
+  .ssd-story {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .ssd-wrapper {
+    padding: 15px;
+  }
+
+  .ssd-image {
+    width: 150px;
+    height: 140px;
+  }
+
+  .ssd-date {
+    font-size: 18px;
+  }
+
+  .ssd-story {
+    font-size: 15px;
+  }
+}

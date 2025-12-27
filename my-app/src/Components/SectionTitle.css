@@ -1,0 +1,21 @@
+.section-title-container {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 20px 0;
+}
+
+.section-title-heading {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #b46a48;
+}
+
+.section-title-subheading {
+  color: #da7665;
+  margin-bottom: 20px;
+  padding: 8px 0;
+  border-top: 2px solid #da7665;
+  border-bottom: 2px solid #da7665;
+}

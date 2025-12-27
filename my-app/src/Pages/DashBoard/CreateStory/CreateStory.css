@@ -1,0 +1,91 @@
+/* Container */
+.story-container {
+  max-width: 900px;
+  margin: 4rem auto;
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 1rem;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+@media (min-width: 1024px) {
+  .story-container {
+    margin: 5rem auto;
+    padding: 3rem;
+  }
+}
+
+/* Form */
+.story-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Grid */
+.story-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .story-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+/* Inputs */
+.story-input,
+.story-datepicker,
+.story-file,
+.story-textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 1rem;
+  font-size: 1rem;
+  outline: none;
+  background-color: #f9fafb;
+}
+
+.story-input:focus,
+.story-textarea:focus,
+.story-datepicker:focus,
+.story-file:focus {
+  border-color: #a78bfa;
+  box-shadow: 0 0 0 2px rgba(167, 139, 250, 0.3);
+}
+
+/* Textarea */
+.story-textarea {
+  min-height: 10rem;
+  resize: none;
+}
+
+/* Submit Button */
+.story-submit {
+  width: 100%;
+  background-color: #f472b6;
+  color: #ffffff;
+  font-weight: 700;
+  padding: 0.75rem;
+  border-radius: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.story-submit:hover {
+  background-color: #db2777;
+  transform: scale(1.03);
+}
+
+/* Submit Icon */
+.submit-icon {
+  font-size: 1.25rem;
+}

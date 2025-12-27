@@ -1,0 +1,44 @@
+.social-login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+.google-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border: 2px solid #ec4899; /* pink border */
+  border-radius: 6px;
+  background: linear-gradient(90deg, #f472b6 0%, #fb7185 100%); /* pink gradient */
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.google-button:hover {
+  background: linear-gradient(90deg, #fb7185 0%, #f43f5e 100%);
+}
+
+.google-icon {
+  font-size: 20px;
+}
+
+.google-text {
+  display: inline-block;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .google-button {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+  .google-icon {
+    font-size: 18px;
+  }
+}

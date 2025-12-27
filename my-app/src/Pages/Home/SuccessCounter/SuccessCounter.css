@@ -1,0 +1,74 @@
+/* Main Section */
+.success-section {
+  margin: 80px 0;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Container Width */
+.success-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Grid Layout */
+.success-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+  padding-bottom: 20px;
+}
+
+@media (min-width: 768px) {
+  .success-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Individual Card */
+.success-card {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  transition: transform 0.4s ease;
+  cursor: pointer;
+}
+
+.success-card:hover {
+  transform: scale(1.05);
+}
+
+/* Icons */
+.success-icon {
+  font-size: 50px;
+  margin: 0 auto;
+  display: block;
+}
+
+.female-icon {
+  color: #ff4f9a;
+}
+
+.male-icon {
+  color: #3b82f6;
+}
+
+.heart-icon {
+  color: #ff3d3d;
+}
+
+/* Number Styling */
+.success-number {
+  font-size: 36px;
+  font-weight: bold;
+  margin-top: 15px;
+  color: #333;
+}
+
+/* Text */
+.success-text {
+  font-size: 18px;
+  color: #666;
+  margin-top: 5px;
+}

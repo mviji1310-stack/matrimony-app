@@ -1,0 +1,51 @@
+.cover-container {
+  position: relative;
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.cover-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+.cover-content {
+  position: relative;
+  text-align: center;
+  color: white;
+  max-width: 500px;
+  padding: 0 20px;
+}
+
+.cover-title {
+  margin-bottom: 20px;
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+.cover-text {
+  margin-bottom: 20px;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.cover-button {
+  padding: 12px 24px;
+  background-color: #da7665;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.cover-button:hover {
+  background-color: #f19881;
+}

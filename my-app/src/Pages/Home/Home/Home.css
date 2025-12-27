@@ -1,0 +1,38 @@
+.home-page {
+  background-color: #fdfcf9;
+  background-image: url('/src/assets/Bg/flower.png');
+  background-repeat: no-repeat;
+  background-position: top left;
+  background-size: 450px;
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  .home-page {
+    background-color: #1f2937; /* gray-800 equivalent */
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .home-page {
+    background-size: 300px;
+    background-position: top left;
+  }
+}
+
+@media (max-width: 768px) {
+  .home-page {
+    background-size: 200px;
+    background-position: top left;
+  }
+}
+
+@media (max-width: 480px) {
+  .home-page {
+    background-size: 150px;
+    background-position: top left;
+  }
+}

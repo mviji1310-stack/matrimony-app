@@ -1,0 +1,177 @@
+
+.viewbio-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.viewbio-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+  border-bottom: 4px solid #ec4899; /* pink-600 */
+}
+
+.viewbio-title {
+  font-size: 2rem;
+  color: #b91c1c; /* pink-700 */
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.profile-image-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.profile-image {
+  width: 144px;
+  height: 144px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #fff;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.existing-biodata {
+  text-align: center;
+  background: #fcd5e1; /* pink-200 */
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.existing-biodata h2 {
+  font-size: 1.2rem;
+  color: #4b5563;
+}
+
+.existing-biodata p {
+  font-weight: 600;
+  color: #9d174d;
+}
+
+.no-biodata {
+  background: #fee2e2; /* pink-100 */
+  color: #b91c1c;
+  padding: 15px;
+  border-left: 4px solid #ec4899;
+  margin-bottom: 20px;
+  font-weight: 600;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.biodata-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.biodata-left,
+.biodata-right {
+  flex: 1;
+  min-width: 300px;
+}
+
+.biodata-row {
+  border-bottom: 1px solid #d1d5db;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+}
+
+.biodata-row h4 {
+  font-weight: 600;
+  color: #ec4899;
+  margin-bottom: 5px;
+}
+
+.biodata-row p {
+  color: #374151;
+}
+
+.premium-btn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #ec4899;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.premium-btn.disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+.premium-label {
+  color: #22c55e;
+  font-weight: 600;
+}
+
+.modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+}
+
+.modal-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #ec4899;
+  color: #fff;
+}
+
+.modal-btn.cancel-btn {
+  background: #9ca3af;
+}
+
+.no-biodata-text {
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .viewbio-title {
+    font-size: 1.5rem;
+  }
+
+  .biodata-grid {
+    flex-direction: column;
+  }
+
+  .biodata-left,
+  .biodata-right {
+    min-width: 100%;
+  }
+}

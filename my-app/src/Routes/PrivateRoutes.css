@@ -1,0 +1,16 @@
+.private-loading-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* Full screen height */
+  background-color: #f0f0f0; /* Light background */
+}
+
+.private-loading-text {
+  margin-top: 16px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #b46a48; /* Accent color */
+  text-align: center;
+}

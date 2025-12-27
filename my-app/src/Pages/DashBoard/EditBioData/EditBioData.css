@@ -1,0 +1,53 @@
+.edit-biodata-container {
+  max-width: 1000px;
+  margin: auto;
+  margin-top: 2rem;
+  padding: 2rem;
+  background-color: #faf6fa;
+  border-radius: 1rem;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.edit-biodata-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #db2777;
+  margin-bottom: 1.5rem;
+}
+
+.edit-biodata-form {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group.full-width {
+  grid-column: span 1;
+}
+
+input, select {
+  border-radius: 0.5rem !important;
+  border: 2px solid #f472b6 !important;
+  padding: 0.5rem;
+}
+
+input:focus, select:focus {
+  outline: none !important;
+  box-shadow: 0 0 0 2px rgba(219, 39, 119, 0.5);
+}
+
+@media(min-width: 768px) {
+  .edit-biodata-form {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .form-group.full-width {
+    grid-column: span 2;
+  }
+}

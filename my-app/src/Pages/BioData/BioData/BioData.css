@@ -1,0 +1,160 @@
+.bio-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 2.5rem 0;
+  gap: 2.5rem;
+}
+
+.bio-container-lg {
+  flex-direction: row;
+  gap: 2.5rem;
+}
+
+.bio-sidebar {
+  width: 24rem;
+  padding: 1.5rem;
+  margin: 0 auto;
+  border-radius: 12px;
+  background-color: #fff;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.bio-sidebar h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #1f2937;
+}
+
+.bio-sidebar form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.bio-flex {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.bio-input-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.bio-input-group label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #1f2937;
+}
+
+.bio-input-group input,
+.bio-input-group select {
+  margin-top: 0.5rem;
+  padding: 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+  outline: none;
+}
+
+.bio-input-group input:focus,
+.bio-input-group select:focus {
+  border-color: #ec4899;
+  box-shadow: 0 0 0 2px rgba(236,72,153,0.3);
+}
+
+.bio-filter-btn {
+  width: 100%;
+  border: 2px solid #ec4899;
+  color: #ec4899;
+  font-weight: bold;
+  padding: 0.75rem;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+.bio-filter-btn:hover {
+  opacity: 0.9;
+}
+
+.bio-main {
+  flex: 1;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.bio-main h1 {
+  font-size: 2.25rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  color: #ec4899;
+}
+
+.bio-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+.bio-pagination {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.bio-pagination p {
+  padding: 0.75rem 0;
+}
+
+.bio-pagination .pages {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.bio-pagination button.page-btn {
+  padding: 0.25rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  cursor: pointer;
+}
+
+.bio-pagination button.page-btn.active {
+  background-color: #ec4899;
+  color: white;
+}
+
+.bio-pagination select {
+  padding: 0.25rem 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  outline: none;
+}
+
+/* Responsive */
+@media screen and (min-width: 1024px) {
+  .bio-container {
+    flex-direction: row;
+    gap: 2.5rem;
+  }
+
+  .bio-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .bio-flex {
+    flex-direction: row;
+    gap: 1.5rem;
+  }
+}

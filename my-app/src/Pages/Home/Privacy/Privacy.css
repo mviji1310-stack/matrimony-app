@@ -1,0 +1,47 @@
+.privacy-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.privacy-title {
+  font-size: 34px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+.privacy-card {
+  background: #ffffff;
+  padding: 20px 25px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.privacy-card h2 {
+  font-size: 20px;
+  margin: 0;
+}
+
+.privacy-card p {
+  margin: 5px 0 0 0;
+  color: #555;
+}
+
+
+.privacy-icon.blue {
+  color: #3b82f6; 
+}
+
+.privacy-icon.green {
+  color: #22c55e; 
+}
+
+.privacy-icon.red {
+  color: #ef4444; 
+}

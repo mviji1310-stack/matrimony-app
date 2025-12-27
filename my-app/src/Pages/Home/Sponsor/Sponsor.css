@@ -1,0 +1,40 @@
+/* Main Section Wrapper */
+.sponsor-section {
+  margin: 40px 0;
+}
+
+/* Background Wrapper */
+.sponsor-wrapper {
+  width: 100%;
+  margin: 0 auto;
+  background: #f2f2f2;
+  padding: 20px 0;
+}
+
+/* Sponsor Logo Styling */
+.sponsor-logo {
+  width: 160px;
+  margin: 0 20px;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+/* Hover Effect */
+.sponsor-logo:hover {
+  transform: scale(1.1);
+  filter: brightness(1.2);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .sponsor-logo {
+    width: 120px;
+    margin: 0 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .sponsor-logo {
+    width: 90px;
+    margin: 0 10px;
+  }
+}

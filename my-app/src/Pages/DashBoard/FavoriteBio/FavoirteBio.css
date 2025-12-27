@@ -1,0 +1,82 @@
+/* Container */
+.favorite-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+/* Title */
+.favorite-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ec4899; /* pink-600 */
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+/* Table wrapper for horizontal scroll on mobile */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+/* Table styling */
+.favorite-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #fbcfe8; /* pink-300 */
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.favorite-table th,
+.favorite-table td {
+  border: 1px solid #fbcfe8;
+  padding: 12px;
+  text-align: left;
+}
+
+.favorite-table thead {
+  background-color: #fcd5e1; /* pink-200 */
+  color: #9d174d; /* pink-900 */
+}
+
+.table-row:hover {
+  background-color: #ffe4f1; /* hover pink */
+}
+
+/* Actions cell */
+.actions-cell {
+  text-align: center;
+}
+
+/* Delete button */
+.delete-btn {
+  background-color: transparent;
+  color: #b91c1c; /* red-700 */
+  padding: 4px 8px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background-color: #fbcfe8; /* pink-300 */
+}
+
+/* No data row */
+.no-data {
+  text-align: center;
+  color: #6b7280; /* gray-500 */
+  padding: 16px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .favorite-title {
+    font-size: 1.5rem;
+  }
+
+  .favorite-table th,
+  .favorite-table td {
+    padding: 8px;
+  }
+}

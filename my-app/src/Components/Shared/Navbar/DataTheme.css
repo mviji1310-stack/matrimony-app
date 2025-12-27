@@ -1,0 +1,95 @@
+/* Container for label + switch */
+.theme-switch-container {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: Arial, sans-serif;
+}
+
+/* Theme text label */
+.theme-label {
+  font-size: 14px;
+  color: #4b5563; /* gray color */
+}
+
+/* Toggle switch wrapper */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 40px;
+  height: 20px;
+}
+
+/* Hide default checkbox */
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* Slider background */
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #d1d5db; /* gray-300 */
+  transition: 0.4s;
+  border-radius: 34px;
+}
+
+/* Circle inside slider */
+.slider::before {
+  position: absolute;
+  content: "";
+  height: 16px;
+  width: 16px;
+  left: 2px;
+  bottom: 2px;
+  background-color: white;
+  transition: 0.4s;
+  border-radius: 50%;
+}
+
+/* Checked state: pink background and circle moves */
+input:checked + .slider {
+  background-color: #ec4899; /* pink-500 */
+}
+
+input:checked + .slider::before {
+  transform: translateX(20px);
+}
+
+/* Rounded slider */
+.slider.round {
+  border-radius: 34px;
+}
+
+.slider.round::before {
+  border-radius: 50%;
+}
+
+/* Responsive tweaks */
+@media (max-width: 640px) {
+  .theme-switch-container {
+    gap: 0.3rem;
+  }
+  .theme-label {
+    font-size: 12px;
+  }
+  .switch {
+    width: 35px;
+    height: 18px;
+  }
+  .slider::before {
+    height: 14px;
+    width: 14px;
+    left: 2px;
+    bottom: 2px;
+  }
+  input:checked + .slider::before {
+    transform: translateX(17px);
+  }
+}

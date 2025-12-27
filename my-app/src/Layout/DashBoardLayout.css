@@ -1,0 +1,11 @@
+.dashboard-layout {
+  background-color: #ffffff; /* default light mode */
+  color: #111111;
+  min-height: 100vh;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.dashboard-layout.dark {
+  background-color: #1d232a; /* dark mode background */
+  color: #ffffff;
+}
